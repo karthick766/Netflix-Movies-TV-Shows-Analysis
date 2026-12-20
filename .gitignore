@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.venv/
+venv/
+# Keep large local data files out of Git unless redistribution is permitted.
+Dataset/netflix_titles.csv
